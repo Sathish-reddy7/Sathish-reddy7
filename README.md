@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sathish 👋
 
-<!--
-**Sathish-reddy7/Sathish-reddy7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Science & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate with a specialization in 
+Cyber Security. After graduation, I transitioned into 
+Data Science, where I've been building practical, end-to-end 
+machine learning projects across classification and 
+regression problems — covering EDA, feature engineering, 
+model comparison, and hyperparameter tuning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about solving real-world problems with data 
+and continuously improving through hands-on practice and 
+feedback-driven learning.
+
+## 🚀 Projects
+
+- [Home Loan Default Prediction](https://github.com/Sathish-reddy7/Home-Loan-Default-Prediction) 
+  — Predicting loan default risk using customer financial data
+  
+- [Cellphone Price Range Prediction](https://github.com/Sathish-reddy7/Cellphone-Price-Range-Prediction) 
+  — Predicting mobile phone price range from specifications
+  
+- [Customer Transaction Prediction](https://github.com/Sathish-reddy7/Customer-Transaction-Prediction) 
+  — Predicting customer transactions using anonymized banking data
+  
+- [Flight Fare Prediction](https://github.com/Sathish-reddy7/Flight-Fare-Prediction) 
+  — Predicting flight ticket prices using regression
+
+## 🛠️ Tech Stack
+Python | Pandas | NumPy | Scikit-learn | XGBoost | Matplotlib | Seaborn
+
+## 📫 Connect with me
+Feel free to reach out for collaboration or feedback!
