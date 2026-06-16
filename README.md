@@ -28,7 +28,7 @@ feedback-driven learning.
   — Predicting flight ticket prices using regression
 
 ## 🛠️ Tech Stack
-Python | Pandas | NumPy | Scikit-learn | XGBoost | Matplotlib | Seaborn
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | XGBoost
 
 ## 📫 Connect with me
 Feel free to reach out for collaboration or feedback!
