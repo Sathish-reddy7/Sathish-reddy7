@@ -27,6 +27,9 @@ feedback-driven learning.
 - [Flight Fare Prediction](https://github.com/Sathish-reddy7/Flight-Fare-Prediction) 
   — Predicting flight ticket prices using regression
 
+- [Bank GoodCredit — Credit Risk Scoring](https://github.com/Sathish-reddy7/Bank-GoodCredit-Credit-Risk-Scoring) 
+  — Predicting customer credit default risk using multi-table banking data
+
 ## 🛠️ Tech Stack
 Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | XGBoost
 
